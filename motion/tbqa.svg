@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+<title id="title">Illustration of training weights. The document competing most strongly with a known match gets more weight. No ranking outcome is implied.</title>
+<style>
+text{font:24px monospace;fill:#efefea}
+.note{font-size:20px;fill:#bfc3cb}
+@media(prefers-reduced-motion:no-preference){
+ .weight{transform-origin:339px 0;animation:grow 4s both}
+ @keyframes grow{0%,25%{transform:scaleX(.34)}75%,100%{transform:scaleX(1)}}
+}
+</style>
+<rect width="640" height="360" fill="#17191d"/>
+<text x="34" y="53">Which competitor gets more weight?</text>
+<path stroke="#45484e" d="M34 80H606M34 270H606"/>
+<text class="note" x="34" y="121">Competing document</text>
+<text class="note" x="339" y="121">Training weight</text>
+<text x="34" y="177" style="fill:#96d8bc">Stronger threat</text>
+<rect class="weight" x="339" y="159" width="245" height="18" fill="#96d8bc"/>
+<text x="34" y="232">Weaker threat</text>
+<rect x="339" y="214" width="83" height="18" fill="#b3b6be"/>
+<text class="note" x="34" y="318">Illustration · not measured results</text>
+</svg>
