@@ -4,7 +4,10 @@ I study search at Rutgers’ HPDA Lab, build backend APIs at Hack4Impact and tea
 
 [Portfolio](https://kinshukgoel.org) · [Writing](https://kinshukgoel.org/blog) · [LinkedIn](https://linkedin.com/in/kinshukgoel2) · [Email](mailto:kinshukgoel2@gmail.com)
 
-![Pixel sunset over a campus observatory](motion/dusk.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="motion/still.svg" />
+  <img src="motion/dusk.svg" width="100%" alt="Pixel sky over a campus observatory" />
+</picture>
 
 ## Selected work
 
@@ -14,11 +17,11 @@ I fine-tuned MiniLM to group related tabs locally in Chrome. The hard part was d
 
 <img src="motion/zen.svg" width="530" alt="ZenTree groups a calculus lecture and practice videos under App. of Derivs." />
 
-[**QueryLift**](https://kinshukgoel.org/project-media/querylift-flow.svg) · I compared ranking quality and latency across retrieval models in Sirjana Bhatta’s project at Rutgers.
+**Threat-Based Query Adaptation** · In my independent study, I tested whether giving the strongest competing documents more weight helps a search model rank known matches higher. *Preprint in preparation.*
 
 [**KareBud**](https://karebud.com) · I worked on voice journaling and the pipeline that turns spoken notes into health entries you can review.
 
-<img src="motion/query.svg" width="49%" alt="The same index searched with the original query, a learned adjustment or three searches with rank fusion" /> <img src="motion/kare.svg" width="49%" alt="Demo screens showing note capture and clinical review" />
+<img src="motion/tbqa.svg" width="49%" alt="Illustrative training weights for two competing documents" /> <img src="motion/kare.svg" width="49%" alt="Demo screens showing note capture and clinical review" />
 
 [**Resume Analyzer**](https://github.com/shuknuk/resume-analyzer) · I tested two fictional résumés against the same frontend role. The sample with page speed and monitoring evidence scored 90, up from 82 in the first run.
 
@@ -34,6 +37,4 @@ I fine-tuned MiniLM to group related tabs locally in Chrome. The hard part was d
 
 [**Earthlight**](https://github.com/shuknuk/Earthlight) · My take on the Pixel Earth wallpaper for Android. The stars stay put as the planet fills with color.
 
-[**Idle Hours**](https://github.com/shuknuk/kg1065-net.art/tree/main/screensaver) · A tiny CSS screensaver made from three drifting windows.
-
-<img src="motion/earthlight.svg" width="49%" alt="Earthlight lock and home previews over New York alongside Tokyo in daylight" /> <img src="motion/idle.svg" width="49%" alt="A sunset, a note and three circles in drifting windows" />
+<img src="motion/earthlight.svg" width="480" alt="Earthlight lock and home previews over New York alongside Tokyo in daylight" />
