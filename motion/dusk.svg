@@ -12,10 +12,10 @@
  #k2stars{opacity:1}.sun{fill:#ffe0ac}.cloud{fill:#ceab9b}
 }
 @media(prefers-reduced-motion:no-preference){
- .cloud{animation:drift 4.8s steps(16) both}
- .sun{animation:rise 4.6s steps(7) both}
- @keyframes drift{from{transform:translateX(-16px)}to{transform:translateX(0)}}
- @keyframes rise{from{transform:translateY(7px)}to{transform:translateY(0)}}
+ .cloud{animation:drift 4s steps(16) infinite alternate}
+ .sun{animation:rise 4s steps(7) infinite alternate}
+ @keyframes drift{0%,28%{transform:translateX(-16px)}72%,100%{transform:translateX(0)}}
+ @keyframes rise{0%,28%{transform:translateY(7px)}72%,100%{transform:translateY(0)}}
 }
 </style>
 <defs><linearGradient id="k2dusk" x2="0" y2="1"><stop stop-color="#393766"></stop><stop offset=".55" stop-color="#c77b94"></stop><stop offset="1" stop-color="#ffc785"></stop></linearGradient><path id="k2pine" d="M0 0h1v3h1v2h1v2h-1v1h2v2H1v3H0v-3h-3V8h2V7h-1V5h1V3h1z"></path></defs>

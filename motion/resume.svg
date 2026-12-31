@@ -1,3 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
-<style>text{fill:#edf2f5;font:24px monospace}.fade{animation:fade 4.8s both}@keyframes fade{0%,32%{opacity:0}68%,100%{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<style>
+text{fill:#edf2f5;font:24px monospace}
+.fade{animation:fade 4s ease-in-out 0s infinite alternate}
+@keyframes fade{0%,34%{opacity:0}66%,100%{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
 <rect width="640" height="360" fill="#f6f6f6"/><text x="36" y="44" style="fill:#222;font:bold 22px sans-serif">Resume Analyzer  /  Fictional example</text><g class=""><rect x="0" y="68" width="640" height="292" fill="#fff"/><text x="36" y="120" style="fill:#383637;font:bold 24px sans-serif">Before · React developer</text><text x="36" y="167" style="fill:#313334;font:23px sans-serif">“Implemented React components and</text><text x="36" y="201" style="fill:#313334;font:23px sans-serif">Redux state management.”</text><text x="320" y="301" text-anchor="middle" style="font:bold 68px sans-serif;fill:#ac7000">82/100</text></g><g class="fade"><rect x="0" y="68" width="640" height="292" fill="#fff"/><text x="36" y="120" style="fill:#383637;font:bold 24px sans-serif">After · Added performance evidence</text><text x="36" y="167" style="fill:#313334;font:23px sans-serif">“Reduced page load time by 30% using code</text><text x="36" y="201" style="fill:#313334;font:23px sans-serif">splitting and monitored frontend performance</text><text x="320" y="301" text-anchor="middle" style="font:bold 68px sans-serif;fill:green">90/100</text></g><text x="36" y="232" class="fade" style="fill:#313334;font:23px sans-serif">with Lighthouse.”</text><text x="55" y="294" class="fade" style="fill:#555;font:22px sans-serif">82 →</text></svg>
