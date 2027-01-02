@@ -14,7 +14,10 @@ I study CS and Data Science at Rutgers.
 **[ZenTree Tabs](https://github.com/shuknuk/zentreeTabs)** — I fine-tuned MiniLM to group Chrome tabs locally. [How I tested it](https://www.kinshukgoel.org/blog/zentree-tabs-local-sentence-embedder)
 
 <p align="center">
-  <img src="motion/zen.svg" width="440" alt="ZenTree groups a calculus lecture and practice videos under App. of Derivs." />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="motion/stills/zen.jpg" />
+    <img src="motion/zen.svg" width="440" alt="ZenTree groups a calculus lecture and practice videos under App. of Derivs." />
+  </picture>
 </p>
 
 ---
@@ -33,7 +36,10 @@ I study CS and Data Science at Rutgers.
 **[KareBud](https://karebud.com)** — I built the pipeline that turns voice notes into symptoms and medications for review.
 
 <p align="center">
-  <img src="motion/kare.svg" width="440" alt="Demo screens showing note capture and clinical review" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="motion/stills/kare.jpg" />
+    <img src="motion/kare.svg" width="440" alt="Demo screens showing note capture and clinical review" />
+  </picture>
 </p>
 
 ---
@@ -41,7 +47,10 @@ I study CS and Data Science at Rutgers.
 **Threat-Based Query Adaptation** — At HPDA Lab, I’m testing whether giving close competitors more weight improves search rankings.
 
 <p align="center">
-  <img src="motion/tbqa.svg" width="440" alt="Illustrative training weights for two competing documents" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="motion/stills/tbqa.jpg" />
+    <img src="motion/tbqa.svg" width="440" alt="Illustrative training weights for two competing documents" />
+  </picture>
 </p>
 
 ## More work
@@ -49,7 +58,10 @@ I study CS and Data Science at Rutgers.
 **[Resume Analyzer](https://github.com/shuknuk/resume-analyzer)** — Researches the role and company before suggesting résumé edits.
 
 <p align="center">
-  <img src="motion/resume.svg" width="360" alt="Two sample reports before and after adding a fictional performance example" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="motion/stills/resume.jpg" />
+    <img src="motion/resume.svg" width="360" alt="Two sample reports before and after adding a fictional performance example" />
+  </picture>
 </p>
 
 ---
@@ -57,7 +69,10 @@ I study CS and Data Science at Rutgers.
 **[Dreamshift #8927](https://github.com/dreamshiftdev/dreamshift/pull/8927)** — My PR remembers your API protocol when you go back a step.
 
 <p align="center">
-  <img src="motion/protocol.svg" width="360" alt="Selecting Anthropic-compatible or OpenAI-compatible during setup" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="motion/stills/protocol.jpg" />
+    <img src="motion/protocol.svg" width="360" alt="Selecting Anthropic-compatible or OpenAI-compatible during setup" />
+  </picture>
 </p>
 
 ---
@@ -65,5 +80,8 @@ I study CS and Data Science at Rutgers.
 **[Earthlight](https://github.com/shuknuk/Earthlight)** — An Android wallpaper that colors in Earth as you unlock your phone.
 
 <p align="center">
-  <img src="motion/earthlight.svg" width="360" alt="Earthlight lock and home previews over New York alongside Tokyo in daylight" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="motion/stills/earthlight.jpg" />
+    <img src="motion/earthlight.svg" width="360" alt="Earthlight lock and home previews over New York alongside Tokyo in daylight" />
+  </picture>
 </p>
