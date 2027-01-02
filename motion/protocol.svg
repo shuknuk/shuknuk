@@ -1,5 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
-<style>text{fill:#edf2f5;font:24px monospace}.fade{animation:fade 4.8s both}@keyframes fade{0%,32%{opacity:0}68%,100%{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<style>
+text{fill:#edf2f5;font:24px monospace}
+.fade{animation:fade 4s ease-in-out -2s infinite alternate}
+@keyframes fade{0%,34%{opacity:0}66%,100%{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
 <title>Dreamshift custom endpoint protocol selector</title>
 <rect width="640" height="360" fill="#202833"/>
 <text x="31" y="48" style="font:22px monospace">Custom endpoint · API protocol</text>
