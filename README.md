@@ -1,52 +1,24 @@
 # What’s up, I’m Kinshuk
 
-I study search at Rutgers’ HPDA Lab, build backend APIs at Hack4Impact and teach kids to code at iCode.
+I study CS and Data Science at Rutgers. At HPDA Lab, I work on **Threat-Based Query Adaptation**. Can a search model rank the right result higher if it pays more attention to its closest competitors?
 
-[Portfolio](https://kinshukgoel.org) · [Writing](https://kinshukgoel.org/blog) · [LinkedIn](https://linkedin.com/in/kinshukgoel2) · [Email](mailto:kinshukgoel2@gmail.com)
+[Portfolio](https://www.kinshukgoel.org/) · [Writing](https://www.kinshukgoel.org/blog) · [LinkedIn](https://linkedin.com/in/kinshukgoel2) · [Email](mailto:kinshukgoel2@gmail.com)
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="motion/still.svg" />
   <img src="motion/dusk.svg" width="100%" alt="Pixel sky over a campus observatory" />
 </picture>
 
-## Selected work
+## Featured projects
 
-### [ZenTree Tabs](https://github.com/shuknuk/zentreeTabs)
+**[ZenTree Tabs](https://github.com/shuknuk/zentreeTabs)** — I fine-tuned MiniLM to group Chrome tabs locally. [One tab fit two different groups](https://www.kinshukgoel.org/blog/zentree-tabs-local-sentence-embedder) depending on what I was doing.
 
-I fine-tuned MiniLM to group related tabs locally in Chrome. The hard part was deciding which tabs actually belong together.
+**[Nothing OS 5.0 for Pixel 7](https://github.com/shuknuk/nothing-os5-pixel7)** — In [my v29 fork](https://github.com/shuknuk/nothing-os5-pixel7/releases/tag/v29) of [riffifi’s port](https://github.com/riffifi/nothing-os5-pixel7), I tuned auto-brightness for the Pixel 7. At 150 lux indoors, the display now targets about 90 nits instead of over 300.
 
-<img src="motion/zen.svg" width="640" alt="ZenTree groups a calculus lecture and practice videos under App. of Derivs." />
+**[KareBud](https://karebud.com)** — I built the pipeline that turns a spoken journal entry into symptoms and medications you can review.
 
-### Threat-Based Query Adaptation
+## More work
 
-In my independent study, I tested whether giving the strongest competing documents more weight helps a search model rank known matches higher. *Preprint in preparation.*
-
-<img src="motion/tbqa.svg" width="640" alt="Illustrative training weights for two competing documents" />
-
-### [KareBud](https://karebud.com)
-
-I worked on voice journaling and the pipeline that turns spoken notes into health entries you can review.
-
-<img src="motion/kare.svg" width="640" alt="Demo screens showing note capture and clinical review" />
-
-### [Resume Analyzer](https://github.com/shuknuk/resume-analyzer)
-
-I tested two fictional résumés against the same frontend role. The sample with page speed and monitoring evidence scored 90, up from 82 in the first run.
-
-<img src="motion/resume.svg" width="640" alt="Two sample reports before and after adding a fictional performance example" />
-
-## Open source
-
-### [Dreamshift #8927](https://github.com/dreamshiftdev/dreamshift/pull/8927)
-
-I proposed a protocol selector for custom endpoints on web, Android and iOS.
-
-<img src="motion/protocol.svg" width="640" alt="Selecting Anthropic-compatible or OpenAI-compatible during setup" />
-
-## Side projects
-
-### [Earthlight](https://github.com/shuknuk/Earthlight)
-
-My take on the Pixel Earth wallpaper for Android. The stars stay put as the planet fills with color.
-
-<img src="motion/earthlight.svg" width="640" alt="Earthlight lock and home previews over New York alongside Tokyo in daylight" />
+- **[Resume Analyzer](https://github.com/shuknuk/resume-analyzer)** — Collects job and company evidence before suggesting résumé edits.
+- **[Dreamshift #8927](https://github.com/dreamshiftdev/dreamshift/pull/8927)** — My PR keeps your protocol selection when you go back during setup.
+- **[Earthlight](https://github.com/shuknuk/Earthlight)** — An Android wallpaper that fills in the Earth as you unlock your phone.
