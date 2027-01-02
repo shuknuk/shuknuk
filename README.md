@@ -22,10 +22,7 @@ I study CS and Data Science at Rutgers.
 **[Nothing OS 5.0 for Pixel 7](https://github.com/shuknuk/nothing-os5-pixel7)** — I forked [riffifi’s port](https://github.com/riffifi/nothing-os5-pixel7) and tuned auto-brightness. At 150 lux, [v29](https://github.com/shuknuk/nothing-os5-pixel7/releases/tag/v29) targets about 90 nits instead of over 300.
 
 <p align="center">
-  <img src="screenshots/pixel7/home.png" width="104" alt="Nothing OS 5.0 on Pixel 7, home screen" />
-  <img src="screenshots/pixel7/quick_settings.png" width="104" alt="Nothing OS 5.0 on Pixel 7, Quick Settings" />
-  <img src="screenshots/pixel7/app_drawer.png" width="104" alt="Nothing OS 5.0 on Pixel 7, app drawer" />
-  <img src="screenshots/pixel7/about_phone.png" width="104" alt="Nothing OS 5.0 on Pixel 7, About phone" />
+  <img src="screenshots/pixel7/home.png" width="104" alt="Nothing OS 5.0 on Pixel 7, home screen" />&ensp;<img src="screenshots/pixel7/quick_settings.png" width="104" alt="Nothing OS 5.0 on Pixel 7, Quick Settings" />&emsp;<img src="screenshots/pixel7/app_drawer.png" width="104" alt="Nothing OS 5.0 on Pixel 7, app drawer" />&ensp;<img src="screenshots/pixel7/about_phone.png" width="104" alt="Nothing OS 5.0 on Pixel 7, About phone" />
 </p>
 
 ---
